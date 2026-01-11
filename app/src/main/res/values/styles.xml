@@ -1,0 +1,12 @@
+<resources>
+
+    <!-- Style untuk RatingBar custom (bintang kuning, interaktif, cocok dark theme) -->
+    <style name="CustomRatingBar" parent="Widget.AppCompat.RatingBar">
+        <item name="android:progressTint">#FFD700</item>
+        <item name="android:secondaryProgressTint">#AAAAAA</item>
+        <item name="android:backgroundTint">#555566</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:maxHeight">48dp</item>
+    </style>
+
+</resources>
